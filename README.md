@@ -56,3 +56,11 @@ Build and preview:
 uv run build_blog.py
 python3 -m http.server 8000
 ```
+
+## Dates
+
+The "Last updated" dates on `index.html` and `research.html` must match the
+CV's update date (`Last updated:` in `assets/cv-changsheng-sun.txt` and the
+`Updated:` footer of the PDF), and the month in the homepage link
+"PDF (Mon YYYY)" must match too. A local, unversioned `.git/hooks/pre-commit`
+script checks this and blocks the commit if they differ.
