@@ -20,7 +20,7 @@ head.jpg            profile photo
 favicon.png         browser-tab icon (64px, transparent background)
 assets/             CV and paper PDFs linked from the pages
   cv-changsheng-sun.pdf  current CV; replace in place to update (no date in name)
-  cv-changsheng-sun.md   same CV as plain text (Markdown) for agents; keep in sync with the PDF
+  cv-changsheng-sun.txt  same CV as plain text (Markdown syntax, .txt so browsers show it inline); keep in sync with the PDF
 
 posts/*.md          blog sources (Markdown + YAML front matter)
 templates/          Jinja2 templates for the blog
